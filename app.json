@@ -26,8 +26,13 @@
       },
       "infoPlist": {
         "NSPhotoLibraryUsageDescription": "Fondly usa tus fotos para encontrar las que se parecen y ayudarte a elegir tu favorita.",
-        "ITSAppUsesNonExemptEncryption": false
+        "ITSAppUsesNonExemptEncryption": false,
+        "CFBundleAllowMixedLocalizations": true
       }
+    },
+    "locales": {
+      "es": "./locales/es.json",
+      "en": "./locales/en.json"
     },
     "android": {
       "adaptiveIcon": {

@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Fondly",
+    "NSPhotoLibraryUsageDescription": "Fondly usa tus fotos para encontrar las que se parecen y ayudarte a elegir tu favorita.",
+    "NSPhotoLibraryAddUsageDescription": "Fondly necesita permiso para guardar la versión mejorada en tu carrete."
+  }
+}

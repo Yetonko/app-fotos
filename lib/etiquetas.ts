@@ -76,7 +76,7 @@ export function formatearEtiqueta(grupoId: string, creationTime: number): string
   return `${formatearFecha(creationTime)} · ${nombre}`;
 }
 
-// Palabras muy comunes que no aportan nada como "álbum" por si solas (ej.
+// Palabras muy comunes (español e inglés) que no aportan nada como "álbum" por si solas (ej.
 // "Excursión de Bret" no deberia crear un album "de"). Deliberadamente no
 // se filtra por longitud de palabra: nombres cortos como "Ana" o "Bob"
 // tienen que seguir contando.
@@ -86,6 +86,11 @@ const PALABRAS_COMUNES = new Set([
   'tu', 'tus', 'es', 'son', 'fue', 'ya', 'no', 'si', 'sí', 'más', 'mas',
   'tan', 'muy', 'pero', 'este', 'esta', 'estos', 'estas', 'ese', 'esa',
   'esos', 'esas', 'lo', 'le', 'les', 'nos', 'que', 'como', 'cuando', 'donde',
+  // Inglés (las de menos de 3 letras ya se descartan por longitud)
+  'the', 'and', 'for', 'with', 'from', 'into', 'onto', 'our', 'ours', 'your',
+  'yours', 'his', 'her', 'hers', 'its', 'their', 'this', 'that', 'these',
+  'those', 'are', 'was', 'were', 'but', 'not', 'too', 'very', 'over', 'out',
+  'off', 'about', 'after', 'before', 'during', 'while', 'when', 'where',
 ]);
 
 // Divide el nombre de actividad en palabras "significativas" (para usar
