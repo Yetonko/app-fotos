@@ -4,7 +4,7 @@
 // fuerza espanol en todo, para que nadie vea la app mezclando idiomas.
 // Al terminar la traduccion, se pone a true (y se sustituira la deteccion por
 // expo-localization junto con el resto del sistema de textos).
-const INGLES_ACTIVADO = false;
+const INGLES_ACTIVADO = true;
 
 export type Idioma = 'es' | 'en';
 
